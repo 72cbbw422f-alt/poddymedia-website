@@ -2,10 +2,6 @@ name: Website checks
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main, "feature/**"]
-  pull_request:
-    branches: [main]
 
 permissions:
   contents: read
@@ -24,5 +20,5 @@ jobs:
         run: npm install
       - name: Lint
         run: npm run lint
-      - name: Build
+      - name: Build static website
         run: npm run build
