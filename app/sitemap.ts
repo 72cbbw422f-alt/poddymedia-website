@@ -1,4 +1,6 @@
 import type { MetadataRoute } from "next";
+
+export const dynamic = "force-static";
 import { apps, getPublishedNews } from "@/lib/content";
 
 export default function sitemap(): MetadataRoute.Sitemap {
