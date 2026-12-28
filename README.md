@@ -1,31 +1,32 @@
-# Poddy Media Website
+# Poddy Media website
 
-Official English-language website for Poddy Media.
+A lightweight, English-language static website for Poddy Media.
 
-## Stack
-- Next.js App Router
-- React
-- TypeScript
-- Responsive custom CSS design system
+## Structure
 
-## Local development
-```bash
-npm install
-npm run dev
-```
+- `site/index.html` — home
+- `site/poddy/index.html` — Poddy product page
+- `site/apps/index.html` — app collection
+- `site/about/index.html` — about
+- `site/support/index.html` — contact and support
+- `site/privacy/index.html` — privacy information
+- `site/assets/` — shared CSS, JavaScript and icon
+- `site/robots.txt` and `site/sitemap.xml` — crawler files
 
-## Validation
-```bash
-npm run build
-npm run lint
-```
+## Build and hosting
 
-## Content
-The app catalogue and published news data are typed in `lib/content.ts`. Public pages read from this source, keeping content separate from presentation. This is the initial content layer, not yet a persistent CMS.
+The site uses plain HTML, CSS and a small amount of JavaScript. There is no application framework, database, CMS, authentication or server-side runtime.
 
-## Admin and deployment
-A protected admin area, authentication provider and persistent content store are not yet configured. Those depend on a confirmed hosting/backend choice. Never put service credentials in client-side code or commit secrets.
+Run `npm run build` to copy the contents of `site/` into `dist/`. Vercel is configured to publish `dist/` using the repository's `vercel.json`. The build has no third-party package dependencies.
 
-## Domain
-Planned production domain: https://poddymedia.app
-\n\n## Website direction\n\nThe site is a static Next.js export. The public experience is intentionally focused on Poddy as the first and only featured app, with a restrained note that more apps are in development. There is no CMS, database, or admin area in this phase.\n\nThe Poddy device screens currently shown on the product page are illustrative interface concepts, not captured screenshots from the shipping app. Replace them with approved, real app screenshots before launch.\n\nThe support form is a static mailto hand-off to support@poddymedia.app. It opens the visitor's email application; it does not submit or store messages on the website. A hosted form endpoint can replace this later if direct web submission is required.\n
+## Before public launch
+
+- Replace the illustrative Poddy interface mockup with approved, real app screenshots.
+- Complete the privacy notice to match actual hosting, analytics/cookie choices and app data practices.
+- Verify that `support@poddymedia.app` receives email.
+- Connect and verify the custom domain `poddymedia.app`.
+- Check all pages and links on iPhone, iPad and desktop.
+
+## Repository workflow
+
+Work on `feature/website-foundation` until the preview has been reviewed. Do not merge to `main` or change the repository's default branch without explicit approval.
