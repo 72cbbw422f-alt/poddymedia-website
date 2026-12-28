@@ -1,15 +1,6 @@
 import type { Metadata } from "next";
-export const metadata: Metadata = { title: "Support", description: "Get help with Poddy Media apps." };
+import Link from "next/link";
+export const metadata: Metadata = { title: "Contact & support", description: "Contact Poddy Media for product questions, feedback and support." };
 export default function SupportPage() {
-  return (
-    <section className="page-section container">
-      <p className="eyebrow">We’re here to help</p>
-      <h1 className="page-title">Support, without<br /><span>the runaround.</span></h1>
-      <p className="page-intro">Have a question, found a problem or want to share an idea? Support contact details will be published here before launch.</p>
-      <div className="contact-panel">
-        <span className="principle-icon">✉</span>
-        <div><h2>Contact Poddy Media</h2><p>We’re preparing a dedicated support channel for product questions and feedback.</p></div>
-      </div>
-    </section>
-  );
+  return <section className="page-section container support-page"><p className="eyebrow">Contact & support</p><h1 className="page-title">Let’s talk.<br /><span>We’re listening.</span></h1><p className="page-intro">A question about Poddy, a thought to share, or something not working quite right? Send us a note and we’ll be glad to hear from you.</p><div className="support-layout"><div className="support-aside"><span className="support-icon">✉</span><h2>Get in touch</h2><p>For questions, feedback and support, reach us by email.</p><a className="support-email" href="mailto:support@poddymedia.app">support@poddymedia.app ↗</a><p className="support-small">We aim to reply as soon as we can.</p></div><div className="contact-form-card"><div className="form-heading"><span className="card-kicker">SEND A MESSAGE</span><h2>How can we help?</h2><p>This form opens your email app with the message ready to send.</p></div><form action="mailto:support@poddymedia.app" method="get" encType="text/plain" className="contact-form"><label>Your name<input name="name" type="text" placeholder="Your name" required /></label><label>Email address<input name="email" type="email" placeholder="you@example.com" required /></label><label>Subject<input name="subject" type="text" placeholder="What is this about?" required /></label><label>Message<textarea name="body" rows={5} placeholder="Write your message..." required /></label><button className="button button-primary form-submit" type="submit">Continue to email <span>↗</span></button><p className="form-note">Your message is sent using your own email application. No message is stored on this website.</p></form></div></div><p className="support-back"><Link href="/poddy">Looking for Poddy? Discover the app →</Link></p></section>;
 }
