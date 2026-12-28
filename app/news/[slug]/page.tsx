@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getNewsArticle, getPublishedNews } from "@/lib/content";
 
-export function generateStaticParams() { return getPublishedNews().map((article) => ({ slug: article.slug })); }
+export const dynamicParams = false;\nexport function generateStaticParams() { return getPublishedNews().map((article) => ({ slug: article.slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const article = getNewsArticle(slug);
