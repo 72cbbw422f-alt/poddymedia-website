@@ -35,3 +35,9 @@
 .poddy-gallery{min-width:0}.poddy-gallery-note{margin:0 0 15px;text-align:center;color:#c5a5ef;font-size:10px;font-weight:800;letter-spacing:1.8px;line-height:1.5}
 .mini-mascot-image{width:36px;height:36px;flex:0 0 36px;object-fit:contain;border-radius:12px;background:linear-gradient(145deg,#241637,#3e245e)}
 @media(max-width:560px){.poddy-gallery-note{font-size:8px;letter-spacing:1.1px;margin-bottom:10px}.mini-mascot-image{width:27px;height:27px;flex-basis:27px}}
+
+/* Accessibility: skip navigation and visible keyboard focus */
+.skip-link{position:absolute;top:10px;left:12px;z-index:1000;padding:11px 16px;border-radius:9px;background:#fff;color:#101321;font-weight:750;transform:translateY(-160%);transition:transform .15s}
+.skip-link:focus{transform:translateY(0)}
+:focus-visible{outline:3px solid #d5a5ff;outline-offset:4px}
+.menu-toggle:focus-visible,.button:focus-visible,.main-nav a:focus-visible,.header-cta:focus-visible{outline:3px solid #d5a5ff;outline-offset:4px}
