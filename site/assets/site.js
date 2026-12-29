@@ -18,3 +18,9 @@ if(toggle&&nav){
   });
 }
 document.querySelectorAll("[data-year]").forEach(node=>node.textContent=String(new Date().getFullYear()));
+
+const currentPath=window.location.pathname.replace(/index\.html$/,"").replace(/\/$/,"")||"/";
+document.querySelectorAll(".main-nav a,.footer-column a").forEach(link=>{
+  const target=new URL(link.href,window.location.origin).pathname.replace(/index\.html$/,"").replace(/\/$/,"")||"/";
+  if(target===currentPath) link.setAttribute("aria-current","page");
+});
