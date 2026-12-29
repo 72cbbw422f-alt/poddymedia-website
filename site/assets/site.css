@@ -169,3 +169,28 @@
 .mascot-app-icon{background:transparent;box-shadow:none;border-radius:0;padding:0;overflow:visible}
 .mascot-app-icon img{width:76px;height:76px;object-fit:contain;filter:drop-shadow(0 5px 10px #0005)}
 .card:has(.mascot-app-icon) .card-orbit{display:none}
+
+
+/* Beta tester sign-up */
+.beta-section{padding:86px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 12% 35%,#7545a42b,transparent 42%),linear-gradient(120deg,#0b1220,#111426 70%,#17142a)}
+.beta-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.beta-copy h2{font-size:clamp(34px,4.5vw,52px);line-height:1.08;letter-spacing:-2px;margin:0 0 20px}
+.beta-copy h2 span{color:#c19aeb}
+.beta-copy>p:last-child{max-width:440px;color:#aeb8c9;font-size:15px;line-height:1.8}
+.beta-form{padding:26px;border:1px solid #ffffff20;border-radius:20px;background:#101827e8;box-shadow:0 20px 60px #0003;display:grid;gap:17px}
+.beta-field{display:grid;gap:7px}
+.beta-field label,.beta-devices legend{font-size:12px;font-weight:700;color:#e8e7f1}
+.beta-field input,.beta-field textarea{width:100%;border:1px solid #ffffff24;border-radius:11px;background:#090f1c;color:var(--text);font:inherit;font-size:14px;padding:12px 14px;outline:none}
+.beta-field textarea{resize:vertical;min-height:88px}
+.beta-field input:focus,.beta-field textarea:focus{border-color:#b783e8;box-shadow:0 0 0 3px #a76be822}
+.beta-field input::placeholder,.beta-field textarea::placeholder{color:#788397}
+.beta-devices{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:12px 20px}
+.beta-devices legend{margin-bottom:10px}
+.beta-devices label,.beta-consent{display:flex;align-items:center;gap:8px;color:#b8c0ce;font-size:12px}
+.beta-devices input,.beta-consent input{accent-color:#a76be8;width:16px;height:16px;flex:0 0 auto}
+.beta-consent{align-items:flex-start;line-height:1.6}
+.beta-consent input{margin-top:2px}
+.beta-submit{border:0;cursor:pointer;width:100%;font:inherit}
+.beta-privacy-note{font-size:10px;line-height:1.6;color:#818da1;margin:0}
+.beta-honeypot{position:absolute!important;left:-5000px!important;width:1px!important;height:1px!important;opacity:0!important}
+@media(max-width:760px){.beta-section{padding:66px 0}.beta-layout{grid-template-columns:1fr;gap:28px}.beta-form{padding:20px}.beta-copy h2{font-size:39px}}
