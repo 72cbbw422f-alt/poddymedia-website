@@ -43,3 +43,58 @@
 .menu-toggle:focus-visible,.button:focus-visible,.main-nav a:focus-visible,.header-cta:focus-visible{outline:3px solid #d5a5ff;outline-offset:4px}
 
 .main-nav a[aria-current="page"],.footer-column a[aria-current="page"]{color:#d8b5ff;text-decoration:underline;text-decoration-color:#9c65d4;text-underline-offset:7px;text-decoration-thickness:2px}
+
+
+/* Mobile Poddy gallery: one readable concept screen per swipe */
+@media(max-width:560px){
+  .poddy-devices{
+    width:calc(100vw - 40px);
+    max-width:none;
+    margin:0 0 0 50%;
+    transform:translateX(-50%);
+    justify-content:flex-start;
+    gap:14px;
+    padding:10px max(12px,calc((100% - min(72vw,250px))/2)) 22px;
+    overflow-x:auto;
+    overscroll-behavior-x:contain;
+    scroll-snap-type:x mandatory;
+    scrollbar-width:thin;
+    scrollbar-color:#8f65b5 #171326;
+  }
+  .poddy-device,
+  .poddy-device:nth-child(1),
+  .poddy-device:nth-child(2),
+  .poddy-device:nth-child(3){
+    flex:0 0 min(72vw,250px);
+    width:min(72vw,250px);
+    max-width:250px;
+    height:390px;
+    transform:none;
+    scroll-snap-align:center;
+  }
+  .poddy-device{padding:5px;border-radius:28px}
+  .poddy-screen{border-radius:23px;padding:12px 9px 0}
+  .screen-status{font-size:8px;padding-bottom:10px}
+  .screen-head{gap:7px;margin:8px 0 14px}
+  .screen-head b{font-size:17px}
+  .screen-head small{font-size:7px}
+  .mini-mascot-image{width:34px;height:34px;flex-basis:34px}
+  .library-actions{gap:5px;margin:10px 0 13px}
+  .library-actions>*{font-size:8px;padding:8px 4px}
+  .screen-label{font-size:7px}
+  .screen-search{font-size:8px;padding:8px 10px;margin:7px 0 10px}
+  .screen-show,.inbox-episode{gap:7px;padding:8px 0}
+  .screen-show b,.inbox-episode b{font-size:8px}
+  .screen-show small,.inbox-episode small{font-size:7px}
+  .cover-art{width:32px;height:32px;flex-basis:32px}
+  .charts-card{padding:11px 9px;margin:10px 0}
+  .charts-card b{font-size:15px}
+  .charts-card span{font-size:7px}
+  .charts-card strong{width:38px;height:38px;font-size:19px;right:9px;top:21px}
+  .poddy-screen h4{font-size:10px;margin:11px 0 7px}
+  .category-grid{gap:5px}
+  .category-grid span{height:39px;font-size:11px;padding:5px 7px}
+  .category-grid b{font-size:7px}
+  .inbox-filters{gap:4px;margin:10px 0}
+  .inbox-filters>*{font-size:7px;padding:7px 6px}
+}
