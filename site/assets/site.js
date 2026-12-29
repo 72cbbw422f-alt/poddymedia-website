@@ -1,9 +1,11 @@
 const toggle=document.querySelector(".menu-toggle");
 const nav=document.querySelector("#primary-navigation");
 if(toggle&&nav){
+  toggle.setAttribute("aria-label","Open navigation");
   const closeMenu=({restoreFocus=false}={})=>{
     document.body.classList.remove("mobile-nav-open");
     toggle.setAttribute("aria-expanded","false");
+    toggle.setAttribute("aria-label","Open navigation");
     if(restoreFocus) toggle.focus();
   };
   toggle.addEventListener("click",()=>{
@@ -11,6 +13,7 @@ if(toggle&&nav){
     if(open){
       document.body.classList.add("mobile-nav-open");
       toggle.setAttribute("aria-expanded","true");
+      toggle.setAttribute("aria-label","Close navigation");
       nav.querySelector("a")?.focus();
     }else{
       closeMenu({restoreFocus:true});
