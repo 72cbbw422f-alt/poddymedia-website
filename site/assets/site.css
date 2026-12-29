@@ -163,3 +163,9 @@
 .apps-closing p{max-width:620px;color:#aab3c4;font-size:14px;margin:0}
 @media(max-width:900px){.app-showcase{grid-template-columns:1fr 1fr}.showcase-poddy{grid-column:span 2}.showcase-art{height:190px}}
 @media(max-width:560px){.apps-page{padding:60px 0 76px}.apps-page>.container{width:calc(100% - 40px)}.apps-page .page-intro{margin-bottom:30px}.app-showcase{grid-template-columns:1fr;gap:15px}.showcase-poddy{grid-column:auto}.showcase-art{height:180px}.showcase-copy{padding:20px}.showcase-copy h2{font-size:27px}.apps-closing{margin-top:28px;padding:24px}.apps-closing h2{font-size:24px}}
+
+
+/* Keep the Poddy mascot clean: no purple tile or decorative orbit behind it */
+.mascot-app-icon{background:transparent;box-shadow:none;border-radius:0;padding:0;overflow:visible}
+.mascot-app-icon img{width:76px;height:76px;object-fit:contain;filter:drop-shadow(0 5px 10px #0005)}
+.card:has(.mascot-app-icon) .card-orbit{display:none}
