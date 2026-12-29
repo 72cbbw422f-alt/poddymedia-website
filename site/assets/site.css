@@ -41,3 +41,5 @@
 .skip-link:focus{transform:translateY(0)}
 :focus-visible{outline:3px solid #d5a5ff;outline-offset:4px}
 .menu-toggle:focus-visible,.button:focus-visible,.main-nav a:focus-visible,.header-cta:focus-visible{outline:3px solid #d5a5ff;outline-offset:4px}
+
+.main-nav a[aria-current="page"],.footer-column a[aria-current="page"]{color:#d8b5ff;text-decoration:underline;text-decoration-color:#9c65d4;text-underline-offset:7px;text-decoration-thickness:2px}
