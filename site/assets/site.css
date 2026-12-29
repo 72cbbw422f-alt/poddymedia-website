@@ -118,3 +118,7 @@
     transition-duration:.01ms!important;
   }
 }
+
+
+/* Non-clickable App Store badge until Poddy is released */
+.app-store-coming{display:inline-flex;flex-direction:column;justify-content:center;min-height:48px;padding:5px 17px 6px;border:1px solid #ffffff35;border-radius:12px;background:linear-gradient(145deg,#252936,#080a10);color:#fff;box-shadow:0 7px 22px #0005;line-height:1.05;cursor:default;user-select:none}.app-store-overline{font-size:8px;letter-spacing:1.1px;font-weight:750;color:#c5c9d4}.app-store-coming strong{font-size:18px;letter-spacing:-.4px;font-weight:700;margin-top:3px}@media(max-width:900px){.poddy-intro .actions{gap:10px}}
